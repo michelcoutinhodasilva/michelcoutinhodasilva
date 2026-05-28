@@ -6,7 +6,7 @@
 - Cursando Ciencia da Computação (FAM) ⌛ 
 ---
 ### Cursos extracurriculares 
-- Desenvolvimento JavaScript (Senai) ⌛
+- Desenvolvimento JavaScript (Senai) ✔️
 - Desenvolvedor Back-End (SENAI) ⌛ 
 - Introdução à Cibersegurança - Cisco ✔️
 - Introdução à IoT e à Transformação Digital - Cisco ✔️
