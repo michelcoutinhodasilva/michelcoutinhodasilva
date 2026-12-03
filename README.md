@@ -1,4 +1,4 @@
-### Olá! Sou Michel coutinho
+### Olá! Sou Michel Coutinho da Silva
 📩 Linkedin: https://www.linkedin.com/in/michel-coutinho-da-silva/
 ---
 ### Formação academica
