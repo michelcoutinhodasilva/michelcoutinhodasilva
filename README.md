@@ -10,6 +10,7 @@
 - Desenvolvedor Back-End (SENAI) ⌛ 
 - Introdução à Cibersegurança - Cisco ✔️
 - Introdução à IoT e à Transformação Digital - Cisco ✔️
+- Desenvolvimento de API REST com Spring Boot
 ---
 ### 🛠️ Ferramentas diversas
 <div align="center">
